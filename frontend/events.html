@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <header class="bg-[#1C1917] flex justify-between sticky top-0">
+        <img class="mb-1 h-[89px]" src="./images/utopia-logo.png">
+        <nav class="hidden md:flex text-white font-bold text-[20px] mt-15 flex justify-evenly w-full">
+            <a href="index.html">Home</a>
+            <a href="index.html#magic-area">Magic</a>
+            <a href="index.html#pokemon-area">Pokemon</a>
+            <a href="index.html#d&d-area">D&D</a>
+            <a href="index.html#games-area">Retro Games</a>
+            <a href="events.html">Events</a>
+        </nav>
+
+        <!-- <button id="showSectionBtn" class="bg-blue-500 text-white px-4 py-2 rounded">
+            Show Section
+        </button> -->
+        <div class="flex md:hidden">
+            <img class="w-[30px] h-[30px] mt-2 mr-2" id="showSectionBtn" src="./images/hamburger.png">
+
+            <div id="mySection" class="flex flex-col hidden p-4 text-white font-bold text-[36px] sm:text-[28px]">
+                <a href="index.html">Home</a>
+                <a href="index.html#magic-area">Magic</a>
+                <a href="index.html#pokemon-area">Pokemon</a>
+                <a href="index.html#d&d-area">D&D</a>
+                <a href="index.html#games-area">Retro Games</a>
+                <a href="events.html">Events</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div>
+        <img class="w-full" src="./images/utopia-games-upscaled-smooth-4x.png">
+    </div>
+    <main class="container mx-auto">
+        <h2 class=" text-[40px] sm:text-[64px] font-semibold mt-12 mb-12">Weekly Schedule</h2>
+
+        <section class="grid gap-25 grid-cols-1 sm:grid-cols-2">
+
+            <article class="flex flex-col justify-center items-center border rounded-md shadow-sm">
+                <p class="flex justify-center items-center font-semibold text-[36px] mt-5 mb-4">Trade Show!</p>
+                <img class="w-100 p-4" src="./images/tradeShows.png">
+            </article>
+            <article class="border rounded-md shadow-sm flex flex-col justify-center items-center">
+                <p class="flex justify-center items-center font-semibold text-[30px] px-4 mt-5">D&D Campaigns - $10/session</p>
+                <img class="w-100 p-4" src="./images/d&DArt.png">
+            </article>
+            <article class="sm:col-span-2 border rounded-md shadow-sm flex flex-col sm:flex-row sm:justify-evenly justify-center items-center mb-20">
+                <p class="flex justify-center items-center font-semibold text-[30px] sm:text-[60px] sm:w-[224px] text-center ">Sell Your Games</p>
+                <img class="w-100 p-4 " src="./images/sellGames.png">
+            </article>
+        </section>
+
+    </main>
+
+
+    <!-- <div class="px-18">
+        <h2 class=" text-[64px] font-semibold mt-12 mb-12">Weekly Schedule</h2>
+
+        <div class="flex justify-between flex-wrap">
+            <section class="border  rounded-md shadow-sm flex flex-col px-9">
+                <p class="flex justify-center items-center font-semibold text-[36px] mt-5">Trade Show!</p>
+                <img class="w-100 mb-11" src="./images/tradeShows.png">
+            </section>
+    
+            <section class="border rounded-md shadow-sm flex flex-col px-9">
+                <p class="flex justify-center items-center font-semibold text-[29px] mt-5">D&D Campaigns - $10/session</p>
+                <img class="w-100 " src="./images/d&DArt.png">
+            </section>
+        </div>
+    
+        <section class="border rounded-md shadow-sm flex justify-between mt-20 mb-32 px-3 py-8">
+            <p class="flex justify-center items-center font-semibold text-[60px] w-[224px] text-center ">Sell Your Games</p>
+            <img class="w-100" src="./images/sellGames.png">
+        </section>
+    </div> -->
+
+
+    <footer class="bg-[#1C1917] sm:p-15 sm:flex-row p-12 flex flex-col justify-evenly">
+
+        <div class="">
+
+            <h2 class="text-[28px] text-white font-semibold">Contact Us</h2>
+            <p class="text-[14px] text-white mt-9">Phone: (209) 526-7184</p>
+            <p class="text-[14px] text-white mt-7">Address: 2051 Tully Rd, Modesto, CA 95350</p>
+            <div class="flex items-center mt-4">
+                <a class="mr-3" href="https://www.facebook.com/UtopiaGamesandCollectibles/">
+                    <img class="w-[78px] h-[69px]" src="./images/facebook-black.png">
+                </a>
+                <a href="https://www.instagram.com/utopia_games/">
+                    <img class="w-[89px] h-[89px]" src="./images/instagram-no-outer-tile.png">
+                </a>
+            </div>
+
+        </div>
+
+        <div>
+            <h2 class="mt-25 sm:mt-0 text-[28px] text-white font-semibold">Store Hours</h2>
+
+            <div class="flex mt-9">
+
+                <div class="text-[14px] text-white">
+                    <p>Monday:</p>
+                    <p class="mt-3">Tuesday:</p>
+                    <p class="mt-3">Wednesday:</p>
+                    <p class="mt-3">Thursday:</p>
+                    <p class="mt-3">Friday:</p>
+                    <p class="mt-3">Saturday:</p>
+                    <p class="mt-3">Sunday:</p>
+                </div>
+
+                <div class="text-[14px] text-white px-5">
+                    <p>11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                    <p class="mt-3">11 AM - 7 PM</p>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="./js/script.js" type="module"></script>
+</body>
+
+</html>
