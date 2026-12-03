@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\zionn\\Desktop\\CodeStack Academy Combine\\A Homework\\Business Website Redesign ShowersZ\\api\\api.csproj": {}
+    "C:\\Users\\cestr\\Desktop\\Repositories\\Business-Website-Redesign-ShowersZ\\api\\api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\zionn\\Desktop\\CodeStack Academy Combine\\A Homework\\Business Website Redesign ShowersZ\\api\\api.csproj": {
+    "C:\\Users\\cestr\\Desktop\\Repositories\\Business-Website-Redesign-ShowersZ\\api\\api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\zionn\\Desktop\\CodeStack Academy Combine\\A Homework\\Business Website Redesign ShowersZ\\api\\api.csproj",
+        "projectUniqueName": "C:\\Users\\cestr\\Desktop\\Repositories\\Business-Website-Redesign-ShowersZ\\api\\api.csproj",
         "projectName": "api",
-        "projectPath": "C:\\Users\\zionn\\Desktop\\CodeStack Academy Combine\\A Homework\\Business Website Redesign ShowersZ\\api\\api.csproj",
-        "packagesPath": "C:\\Users\\zionn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\zionn\\Desktop\\CodeStack Academy Combine\\A Homework\\Business Website Redesign ShowersZ\\api\\obj\\",
+        "projectPath": "C:\\Users\\cestr\\Desktop\\Repositories\\Business-Website-Redesign-ShowersZ\\api\\api.csproj",
+        "packagesPath": "C:\\Users\\cestr\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\cestr\\Desktop\\Repositories\\Business-Website-Redesign-ShowersZ\\api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\zionn\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\cestr\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
