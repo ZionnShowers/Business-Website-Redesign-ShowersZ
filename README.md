@@ -1,0 +1,7 @@
+# Business Website Redesign Utopia Games and Collectibles
+- Chris Estrada/Zionn Showers
+- Date- 12/4/26
+- Assignment Name - Business Website Redesign
+- What you did- we Built a website for a game store that sells cards, tabletop games, and retro console games. They did not have a website, only a Facebook and Instagram, so we pulled images and information from their posts and other sites. The backend is C# and the frontend is HTML, JavaScript, and Typescript. We used cards with a gradient and drop shadow to showcase the individual items on the main page showing the latest items the store has to offer. The idea is that the visitors can come to the site and click on the items to purchase them taking them to a product page. There are also links on the home site that would show each product category with more items to buy. The items are separated by category of the more popular games and retro games are listed at the bottom. We also created an events page that lists weekly recurring events and other occasional events the store has so the customers could know and call to ask for more information. The site was designed for full laptop, tablet, and mobile with responsive design in mind. 
+- Peer Review:
+- Review: 
