@@ -21,7 +21,7 @@ namespace api.Repositories
 
         public async Task<Inventory?> GetByIdAsync(int id)
         {
-            return await _db.Inventory.FindAsync();
+            return await _db.Inventory.FindAsync(id);
         }
 
         public async Task UpdateAsync(Inventory inventory)

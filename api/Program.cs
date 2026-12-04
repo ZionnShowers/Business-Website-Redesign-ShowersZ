@@ -11,6 +11,18 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+builder.Services.AddCors(options =>
+{
+options.AddPolicy("Frontend", policy=>{
+        // here we are going to let our app know which
+        // origins and requests to allow
+        policy.AllowAnyOrigin()
+        //allows any requests header like Content-Type
+        .AllowAnyHeader()
+        // allows and HTTP Method: GET, POST, PUT, DELETE
+        .AllowAnyMethod();
+});
+});
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
@@ -46,6 +58,8 @@ app.UseHttpsRedirection();
 app.UseCors("Frontend");
 
 app.UseAuthorization();
+
+app.UseCors("Frontend");
 
 app.MapControllers();
 
