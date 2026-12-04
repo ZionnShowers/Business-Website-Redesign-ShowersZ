@@ -10,7 +10,7 @@
 
 <body>
 
-    <header class="bg-[#1C1917] flex justify-between sticky top-0">
+    <header class="bg-[#1C1917] flex justify-between sticky top-0 z-1">
         <img class="mb-1 h-[89px]" src="./images/utopia-logo.png">
         <nav class="hidden md:flex text-white font-bold text-[20px] mt-15 flex justify-evenly w-full">
             <a href="index.html">Home</a>
@@ -42,7 +42,7 @@
     <div>
         <img class="w-full" src="./images/utopia-games-upscaled-smooth-4x.png">
     </div>
-    <main class="container mx-auto px-3 sm:px-10 md:px-20">
+    <main class="container mx-auto px-3 sm:px-10">
         <p id="status">Loading items...</p>
         <h2 class=" text-[40px] sm:text-[64px] font-semibold mt-12 mb-12">Weekly Schedule</h2>
 
@@ -51,17 +51,17 @@
 
         <section class="grid gap-25 grid-cols-1 sm:grid-cols-2 mt-29">
 
-            <article class="flex flex-col justify-center items-center border rounded-md shadow-sm">
+            <article class="flex flex-col justify-center items-center   rounded-md shadow-xl">
                 <p class="flex justify-center items-center font-semibold text-[36px] mt-5 mb-4">Trade Show!</p>
                 <img class="w-100 p-4" src="./images/tradeShows.png">
             </article>
-            <article class="border rounded-md shadow-sm flex flex-col justify-center items-center">
+            <article class=" rounded-md shadow-xl flex flex-col justify-center items-center">
                 <p class="flex justify-center items-center font-semibold text-[30px] px-4 mt-5">D&D Campaigns -
                     $10/session</p>
                 <img class="w-100 p-4" src="./images/d&DArt.png">
             </article>
             <article
-                class="sm:col-span-2 border rounded-md shadow-sm flex flex-col sm:flex-row sm:justify-evenly justify-center items-center mb-20">
+                class="sm:col-span-2 rounded-md shadow-xl flex flex-col sm:flex-row sm:justify-evenly justify-center items-center mb-20">
                 <p
                     class="flex justify-center items-center font-semibold text-[30px] sm:text-[60px] sm:w-[224px] text-center ">
                     Sell Your Games</p>
