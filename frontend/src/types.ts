@@ -4,3 +4,9 @@ export interface Inventory {
     name: string;
     price: number;
 }
+
+export interface Events {
+    imageUrl: string;
+    name: string;
+    price: number;
+}
