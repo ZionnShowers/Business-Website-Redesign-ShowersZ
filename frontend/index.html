@@ -27,14 +27,14 @@
         <div class="flex md:hidden">
             <img class="w-[30px] h-[30px] mt-2 mr-2" id="showSectionBtn" src="./images/hamburger.png">
 
-            <div id="mySection" class="flex flex-col hidden p-4 text-white font-bold text-[36px] sm:text-[28px]">
+            <nav id="mySection" class="flex flex-col hidden p-4 text-white font-bold text-[36px] sm:text-[28px]">
                 <a href="index.html">Home</a>
                 <a href="#magic-area">Magic</a>
                 <a href="#pokemon-area">Pokemon</a>
                 <a href="#d&d-area">D&D</a>
                 <a href="#games-area">Retro Games</a>
                 <a href="events.html">Events</a>
-            </div>
+            </nav>
         </div>
 
     </header>
@@ -44,31 +44,104 @@
     </div>
 
     <div class="px-20">
+        <p id="status">Loading the menu…</p>
         <div>
             <img id="magic-area" class="w-[224px] scroll-mt-20" src="./images/Magic-The-Gathering-logo.png">
-            <section >
-                <p class="text-[24px]">Latest Products</p>
+            <p class="text-[24px]">Latest Products</p>
+            <section id="magic-cards" class="flex gap-4 flex-wrap">
+
+                <!-- <article class="border rounded-md bg-gradient-to-b from-green-500 to-white">
+                    <img class="p-4" src="./images/cloud.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Cloud</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-green-500 to-white">
+                    <img src="./images/terra.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Terra</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-green-500 to-white">
+                    <img src="./images/yshtola.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Yshtola</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-green-500 to-white">
+                    <img src="./images/tidus.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Tidus</p>
+                </article> -->
+
             </section>
         </div>
 
         <div>
             <img id="pokemon-area" class="w-[273px] scroll-mt-20" src="./images/pokemon-logo.png">
-            <section >
-                <p class="mt-14 text-[24px]">Latest Products</p>
+            <p class="mt-14 text-[24px]">Latest Products</p>
+            <section id="pokemon-cards" class="flex gap-4 flex-wrap">
+
+                <!-- <article class="border rounded-md bg-gradient-to-b from-yellow-400 to-white">
+                    <img class="p-4" src="./images/30thBox.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Cloud</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-400 to-white">
+                    <img src="./images/30thDitto.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Terra</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-400 to-white">
+                    <img src="./images/30thBundle6.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Yshtola</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-400 to-white">
+                    <img src="./images/30thBooster.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Tidus</p>
+                </article> -->
+
             </section>
         </div>
 
         <div>
             <img id="d&d-area" class="w-[291px] scroll-mt-20" src="./images/Dungeons-and-Dragons-logo.png">
-            <section >
-                <p class="text-[24px]">Latest Products</p>
+            <p class="text-[24px]">Latest Products</p>
+            <section id="d&d-cards" class="flex gap-4 flex-wrap">
+
+                <!-- <article class="border rounded-md bg-gradient-to-b from-yellow-700 to-white">
+                    <img class="p-4" src="./images/PlayerHandbook.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Cloud</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-700 to-white">
+                    <img src="./images/DungeonMasterGuide.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Terra</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-700 to-white">
+                    <img src="./images/MonsterManual.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Yshtola</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-yellow-700 to-white">
+                    <img src="./images/WorldWarCraft.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Tidus</p>
+                </article> -->
+
             </section>
         </div>
 
         <div>
             <img id="games-area" class="w-[300px] scroll-mt-20" src="./images/UtopiaGames.png">
-            <section >
-                <p class="mt-6 text-[24px]">Latest Products</p>
+            <p class="mt-6 text-[24px]">Latest Products</p>
+            <section id="games-cards" class="flex gap-4 flex-wrap">
+
+                <!-- <article class="border rounded-md bg-gradient-to-b from-blue-500 to-white">
+                    <img class="p-4" src="./images/DoubleDragon2.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Cloud</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-blue-500 to-white">
+                    <img src="./images/SonicBlast.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Terra</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-blue-500 to-white">
+                    <img src="./images/ZeldaN64.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Yshtola</p>
+                </article>
+                <article class="border rounded-md bg-gradient-to-b from-blue-500 to-white">
+                    <img src="./images/MarioKartDS.png">
+                    <p class="font-bold text-[20px] flex">Final Fantasy Commander - Tidus</p>
+                </article> -->
+
             </section>
         </div>
     </div>
