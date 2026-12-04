@@ -63,7 +63,7 @@ const showInventory = (items) => {
             border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-400 to-white";
         }
         else if (item.categoryId == "D&D") {
-            border.classList = "p-4 drop-shadow-lg/50rounded-md bg-gradient-to-b from-yellow-700 to-white";
+            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-700 to-white";
         }
         else {
             border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-blue-500 to-white";
@@ -83,7 +83,7 @@ const showInventory = (items) => {
         itemName.classList.add("font-bold", "w-61", "text-base");
         const itemPrice = document.createElement("p");
         itemPrice.textContent = `$${item.price.toFixed(2)}`;
-        itemPrice.classList = "text-[#DA0000] flex justify-end";
+        itemPrice.classList = "text-green-800 font-semibold flex justify-end items-end";
         border.appendChild(itemImg);
         border.appendChild(itemName);
         border.appendChild(itemPrice);
