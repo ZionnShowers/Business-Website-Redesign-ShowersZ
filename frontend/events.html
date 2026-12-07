@@ -11,15 +11,23 @@
 <body>
 
     <header class="bg-[#1C1917] flex justify-between sticky top-0 z-1">
-        <img class="mb-1 h-[89px]" src="./images/utopia-logo.png">
-        <nav class="hidden md:flex text-white font-bold text-[20px] mt-15 flex justify-evenly w-full">
+        <img class="mb-1 h-[89px]" src="./images/logo-only-transparent.png">
+    <nav class="hidden md:block text-white font-bold text-[20px] mt-15">
+        <details class="relative">
+            <summary class="cursor-pointer list-none">
+            Menu <span aria-hidden="true">▾</span>
+            </summary>
+
+            <div class="absolute right-0 z-10 mt-2 flex min-w-48 max-w-[calc(100vw-1rem)] flex-col gap-3 rounded bg-black p-4 text-white shadow-lg">
             <a href="index.html">Home</a>
-            <a href="index.html#magic-area">Magic</a>
-            <a href="index.html#pokemon-area">Pokemon</a>
-            <a href="index.html#d&d-area">D&D</a>
-            <a href="index.html#games-area">Retro Games</a>
+            <a href="#magic-area">Magic</a>
+            <a href="#pokemon-area">Pokemon</a>
+            <a href="#d&d-area">D&amp;D</a>
+            <a href="#games-area">Retro Games</a>
             <a href="events.html">Events</a>
-        </nav>
+            </div>
+        </details>
+    </nav>
 
         <!-- <button id="showSectionBtn" class="bg-blue-500 text-white px-4 py-2 rounded">
             Show Section

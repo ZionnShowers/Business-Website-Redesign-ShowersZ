@@ -57,16 +57,16 @@ const showInventory = (items) => {
         console.log(item);
         const border = document.createElement("article");
         if (item.categoryId == "Magic") {
-            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-green-500 to-white";
+            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-green-500 to-white flex h-[377px] flex-col";
         }
         else if (item.categoryId == "Pokemon") {
-            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-400 to-white";
+            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-400 to-white flex h-[377px] flex-col";
         }
         else if (item.categoryId == "D&D") {
-            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-700 to-white";
+            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-yellow-700 to-white flex h-[377px] flex-col";
         }
         else {
-            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-blue-500 to-white";
+            border.classList = "p-4 drop-shadow-lg/50 rounded-md bg-gradient-to-b from-blue-500 to-white flex h-[377px] flex-col";
         }
         // border.classList.add("w-[366px]")
         // border.classList.add("h-[377]")
@@ -80,10 +80,10 @@ const showInventory = (items) => {
         // itemImg.classList.add("justify-center")
         const itemName = document.createElement("p");
         itemName.textContent = `${item.name}`;
-        itemName.classList.add("font-bold", "w-61", "text-base");
+        itemName.classList.add("font-bold", "w-61", "text-base", "mt-6", "xl:mt-0");
         const itemPrice = document.createElement("p");
         itemPrice.textContent = `$${item.price.toFixed(2)}`;
-        itemPrice.classList = "text-green-800 font-semibold flex justify-end items-end";
+        itemPrice.classList = "mt-auto self-end text-green-800 font-semibold";
         border.appendChild(itemImg);
         border.appendChild(itemName);
         border.appendChild(itemPrice);
